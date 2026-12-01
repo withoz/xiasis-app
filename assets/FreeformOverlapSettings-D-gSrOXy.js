@@ -1,0 +1,1 @@
+const a="axia:freeform-overlap-on-draw";let t=!0;try{localStorage.getItem(a)==="false"&&(t=!1)}catch{}const r=new Set;function n(){return t}function o(e){return r.add(e),()=>{r.delete(e)}}export{n as getFreeformOverlap,o as onFreeformOverlapChange};

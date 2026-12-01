@@ -1,0 +1,1 @@
+const a="axia:torus-path-b-mode";let o=!0;try{localStorage.getItem(a)==="false"&&(o=!1)}catch{}const t=new Set;function n(){return o}function r(e){return t.add(e),()=>{t.delete(e)}}export{n as getTorusPathBMode,r as onTorusPathBModeChange};

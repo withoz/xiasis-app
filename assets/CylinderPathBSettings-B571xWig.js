@@ -1,0 +1,1 @@
+const a="axia:cylinder-path-b-mode";let n=!0;try{localStorage.getItem(a)==="false"&&(n=!1)}catch{}const t=new Set;function r(){return n}function o(e){return t.add(e),()=>{t.delete(e)}}export{r as getCylinderPathBMode,o as onCylinderPathBModeChange};

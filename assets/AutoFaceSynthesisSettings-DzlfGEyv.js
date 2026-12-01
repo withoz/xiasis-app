@@ -1,0 +1,1 @@
+const a="axia:auto-face-synthesis-on-draw";let n=!0;try{localStorage.getItem(a)==="false"&&(n=!1)}catch{}const t=new Set;function s(){return n}function o(e){return t.add(e),()=>{t.delete(e)}}export{s as getAutoFaceSynthesis,o as onAutoFaceSynthesisChange};

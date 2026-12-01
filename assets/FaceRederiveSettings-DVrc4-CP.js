@@ -1,0 +1,1 @@
+const a="axia:face-rederive-on-draw";let r=!0;try{localStorage.getItem(a)==="false"&&(r=!1)}catch{}const t=new Set;function n(){return r}function c(e){return t.add(e),()=>{t.delete(e)}}export{n as getFaceRederive,c as onFaceRederiveChange};

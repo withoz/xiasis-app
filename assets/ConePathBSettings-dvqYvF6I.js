@@ -1,0 +1,1 @@
+const o="axia:cone-path-b-mode";let n=!0;try{localStorage.getItem(o)==="false"&&(n=!1)}catch{}const t=new Set;function a(){return n}function r(e){return t.add(e),()=>{t.delete(e)}}export{a as getConePathBMode,r as onConePathBModeChange};

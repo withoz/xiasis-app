@@ -1,0 +1,1 @@
+const n="axia:sphere-path-b-mode";let a=!0;try{localStorage.getItem(n)==="false"&&(a=!1)}catch{}const t=new Set;function r(){return a}function o(e){return t.add(e),()=>{t.delete(e)}}export{r as getSpherePathBMode,o as onSpherePathBModeChange};
